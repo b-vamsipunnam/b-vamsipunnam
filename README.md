@@ -46,9 +46,9 @@ Python · Java · Robot Framework · SeleniumLibrary · Pabot · Salesforce APIs
 ## Community
 
 - **IEEE Senior Member.**
-- **IEEE panel reviewer:** Reviewed eight Senior Member applications during the November 2026 application review panel.
-- **IEEE Access peer reviewer:** Completed a manuscript review in November 2026.
-- **Community speaker:** Presented *Salesforce Application Automation with CumulusCI and Robot Framework Integration* at the Robot Framework Americas meetup in April 2026.
+- **IEEE Senior Member Panel Reviewer:** Evaluated eight Senior Member applications during the November 2026 review panel.
+- **IEEE Access Peer Reviewer:** Completed three peer-review assignments across two research manuscripts in November and December 2026.
+- **Community Speaker:** Presented *Salesforce Application Automation with CumulusCI and Robot Framework Integration* at the Robot Framework Americas meetup in April 2026.
 
 ## Connect
 
