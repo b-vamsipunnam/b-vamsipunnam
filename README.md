@@ -109,6 +109,8 @@ across different worker configurations on a single machine.
 - **IEEE Senior Member**
 - **IEEE Senior Member Panel Reviewer**
 - **IEEE Access Peer Reviewer**
+- **IEEE Published Author**
+- **IEEE Conference Speaker**
 - **Robot Framework Americas Speaker:** Presented
   *Salesforce Application Automation with CumulusCI and Robot
   Framework Integration* in April 2026.
