@@ -101,7 +101,7 @@ across different worker configurations on a single machine.
 | Salesforce | Salesforce CLI, SOQL, Data API, Tooling API, CumulusCI |
 | Databases | Oracle, SQL Server |
 | Cloud storage | Amazon S3 |
-| AI-assisted development | GitHub Copilot, ChatGPT, OpenAI Codex |
+| AI-assisted development | GitHub Copilot, OpenAI Codex |
 
 ## Community
 
