@@ -66,6 +66,9 @@ Both keywords were released in
 
 ### Bug fixes and test improvements
 
+Both fixes were released in
+[SeleniumLibrary 6.10.0](https://github.com/robotframework/SeleniumLibrary/releases/tag/v6.10.0).
+
 - [**Table footer validation**](https://github.com/robotframework/SeleniumLibrary/pull/2000)
   improved table footer matching to recognize both `<th>` and `<td>`
   cells, with additional regression tests.
