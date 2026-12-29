@@ -1,6 +1,6 @@
 # Hi, I'm Vamsi
 
-**Lead SDET | Enterprise Automation Engineer | [Robot Framework Ambassador](https://robotframework.org/ambassador/)**
+**Lead SDET | Enterprise Automation Engineer | [Robot Framework Ambassador](https://robotframework.org/ambassador/) | [IEEE Senior Member](https://ieeexplore.ieee.org/author/284326241401353)**
 
 I'm Bhimeswara Vamsi Punnam, a Lead Software Development Engineer
 in Test with 12+ years of experience building automation frameworks,
@@ -108,7 +108,7 @@ across different worker configurations on a single machine.
 
 ## Community
 
-- [**Robot Framework Ambassador**](https://robotframework.org/ambassador/)
+- **Robot Framework Ambassador**
 - **IEEE Senior Member**
 - **IEEE Senior Member Panel Reviewer**
 - **IEEE Access Peer Reviewer**
